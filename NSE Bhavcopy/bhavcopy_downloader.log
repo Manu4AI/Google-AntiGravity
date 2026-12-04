@@ -1763,3 +1763,9 @@
 2026-12-03 13:46:58,516 - INFO - Successfully downloaded: bhavcopy_20261202.csv -> 2026/
 2026-12-03 13:47:00,016 - INFO - Attempting download for 03-12-2026...
 2026-12-03 13:47:00,222 - INFO - Successfully downloaded: bhavcopy_20261203.csv -> 2026/
+2026-12-04 19:52:27,189 - INFO - --> Mode: Catch-Up / Check Today (For Task Scheduler)
+2026-12-04 19:52:27,190 - INFO - --- Running Daily Job for 2026-12-04 ---
+2026-12-04 19:52:27,196 - INFO - Last downloaded data found for: 2026-12-03
+2026-12-04 19:52:27,196 - INFO - Catching up from 2026-12-04 to 2026-12-04...
+2026-12-04 19:52:27,196 - INFO - Attempting download for 04-12-2026...
+2026-12-04 19:52:27,537 - INFO - Successfully downloaded: bhavcopy_20261204.csv -> 2026/
