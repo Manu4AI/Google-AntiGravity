@@ -1904,3 +1904,9 @@
 2026-12-28 21:40:33,694 - WARNING - Date Mismatch! Requested: 2026-12-27, Received: 2026-12-24
 2026-12-28 21:40:35,195 - INFO - Attempting download for 28-12-2026...
 2026-12-28 21:40:35,440 - INFO - Successfully downloaded: bhavcopy_20261228.csv -> 2026/
+2026-12-29 19:02:39,901 - INFO - --> Mode: Catch-Up / Check Today (For Task Scheduler)
+2026-12-29 19:02:39,901 - INFO - --- Running Daily Job for 2026-12-29 ---
+2026-12-29 19:02:39,913 - INFO - Last downloaded data found for: 2026-12-28
+2026-12-29 19:02:39,913 - INFO - Catching up from 2026-12-29 to 2026-12-29...
+2026-12-29 19:02:39,913 - INFO - Attempting download for 29-12-2026...
+2026-12-29 19:02:40,609 - INFO - Successfully downloaded: bhavcopy_20261229.csv -> 2026/
